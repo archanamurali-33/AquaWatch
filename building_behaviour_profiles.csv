@@ -1,8 +1,0 @@
-,water_pressure_bar,water_pressure_bar,flow_rate_lps,flow_rate_lps,water_consumption_liters,water_consumption_liters,tank_level_percent,tank_level_percent
-,mean,std,mean,std,mean,std,mean,std
-building_id,,,,,,,,
-B01,3.199,0.119,0.946,0.353,946.741,351.695,79.913,2.125
-B02,3.199,0.121,1.078,0.4,1077.574,399.364,79.601,2.215
-B03,3.198,0.119,1.213,0.446,1212.623,444.963,79.349,2.261
-B04,3.203,0.121,1.344,0.496,1344.517,495.915,79.046,2.272
-B05,3.198,0.12,1.481,0.543,1481.46,543.217,78.748,2.329
